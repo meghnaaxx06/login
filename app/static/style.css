@@ -1,0 +1,35 @@
+#wlc{
+    display: flex;
+   justify-content: center; 
+   color: rgb(68, 68, 127);
+   font-family: sans-serif;
+}
+body{
+    background-color: beige;
+}
+#form{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:rgb(68, 68, 127) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#button{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+#button button{
+
+    
+    background-color: rgb(68, 68, 127);
+    color: beige;
+    
+   
+    
+}
